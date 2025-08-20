@@ -1,0 +1,6 @@
+@ExcelToPdfApi_HostAddress = http://localhost:5143
+
+GET {{ExcelToPdfApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
